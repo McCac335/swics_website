@@ -239,7 +239,7 @@ main {
     -webkit-text-stroke: 2px var(--swics-dark-accent);
 }
 
-.partnership-banner {
+.hackday-banner {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -260,7 +260,7 @@ main {
     white-space: nowrap;
 }
 
-.partnership-logos {
+.hackday-logos {
     display: flex;
     align-items: center;
     background: rgba(255, 255, 255, 0.1);
@@ -275,7 +275,7 @@ main {
     width: auto;
 }
 
-.partnership-logos span {
+.hackday-logos span {
     margin: 0 12px;
     font-size: 1.2rem;
     color: var(--off-black);
@@ -720,7 +720,7 @@ footer {
         grid-template-columns: repeat(4, 1fr);
     }
 
-    .partnership-banner {
+    .hackday-banner {
         flex-direction: row;
         gap: 15px;
     }
