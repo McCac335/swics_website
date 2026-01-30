@@ -253,7 +253,7 @@ main {
 
 .banner-label {
     font-family: "display-font", sans-serif;
-    font-size: clamp(1.25rem, 2vw, 1.5rem);
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
     letter-spacing: 2px;
     text-transform: uppercase;
     color: black;
@@ -271,7 +271,7 @@ main {
 }
 
 .brand-logo {
-    height: 24px;
+    height: 36px;
     width: auto;
 }
 
@@ -413,6 +413,44 @@ main {
 .sponsor-button:hover .subheading {
     color: var(--swics-bright-accent);
     animation: jump 0.3s ease infinite alternate;
+}
+
+.partners-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  /* smaller gap for rows, larger for columns*/
+  gap: 2rem 4rem;        
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 20px;
+}
+
+.partners-logos a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex: 0 1 250px;       
+  height: 120px;
+}
+
+.partner-logo {
+  max-height: 80px;
+  max-width: 90%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+#fintech-logo {
+    /* make slightly larger for square logo*/
+   max-height: 120px !important; 
+}
+
+.partner-logo:hover {
+  transform: scale(1.05);
 }
 
 hr {
